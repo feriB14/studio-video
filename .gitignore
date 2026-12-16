@@ -1,0 +1,15 @@
+# Hasil render
+*.mp4
+*.mkv
+*.mov
+
+# File sementara / dependensi
+*.deb
+*.tar.xz
+*.gz
+Packages*
+tmp/
+temp/
+__pycache__/
+node_modules/
+.DS_Store

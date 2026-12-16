@@ -1,0 +1,11 @@
+# Storyboard — 5 Scene
+
+| Scene | Durasi | Visual | Teks di Layar | Voice Over (VO) | Transisi | Audio |
+|-------|--------|--------|---------------|-----------------|----------|-------|
+| 1 | 00:00–00:08 (8 detik) | Siluet Masjidil Haram dilihat dari atas. Ka'bah di tengah, dikelilingi jemaah abstraks (titik/lingkaran tanpa wajah). Judul muncul dengan kaligrafi "الكَعْبَة". | "Proses Terbentuknya Ka'bah" | "Ka'bah, rumah Allah di tengah Makkah. Bagaimana cara ternyata dibangun?" | Fade in dari hitam, zoom perlahan ke Ka'bah | Instrumental nasheed lembut + bunyi adzan jauh di latar |
+| 2 | 00:08–00:21 (13 detik) | Dua blok batu diletakkan satu demi satu (abstrak, tanpa sosok manusia). Siluet tangan menempatkan Hijr Aswad di sudut. Garis waktu sederhana muncul di bawah. | "Nabi Ibrahim & Nabi Ismail a.s." | "Mula-mula, Nabi Ibrahim dan putranya Nabi Ismail a.s. mendirikan Ka'bah atas perintah Allah, sebagai tempat menyembah Esa." | Batu geser ke kanan, jejak lingkaran tertinggal | VO + efek suara batu bersentuhan ringan |
+| 3 | 00:21–00:35 (14 detik) | Bentuk Ka'bah berubah (poligon ditambah) melambangkan renovasi Quraisy. Titik berwarna di Hijr Aswad dengan cerita pemilihan tempat melalui kain yang diangkat bersama para pemuka, tanpa gambar Nabi figuratif. | "Renovasi Quraisy → pemasangan Hijr Aswad" | "Abad kemudian, kaum Quraisy merenovasi Ka'bah. Saat memasang Hijr Aswad, Nabi Muhammad SAW menempatkannya pada kain dan diangkat bersama para pemuka, agar tidak ada pertengkaran." | Wipe kiri ke kanan melalui siluet dinding Ka'bah | VO + bunyi kerusuhan bangunan ringan + suara kain goyah |
+| 4 | 00:35–00:47 (12 detik) | Garis waktu dari masa Sahabah, Bani Umayyah, Abbasiyah, Ottoman, hingga era Arab Saudi sekarang. Peta Makkah berkembang di sekeliling Ka'bah. | "Dijaga dan direnovasi hingga kini" | "Sejak masa Islam, Ka'bah dijaga dan direnovasi berkali-kali — hingga bentuknya yang kita lihat sekarang." | Mask reveal melalui siluet Ka'bah ke scene berikutnya | VO + instrumental naik, nada penutup |
+| 5 | 00:47–00:55 (8 detik) | Ka'bah utuh dengan cahaya menyelimuti. Teks penutup dan CTA muncul. | "Subhanallah. Simpan dan bagikan manfaatnya." | "Semoga bermanfaat. Jangan lupa simpan dan bagikan video ini." | Fade out ke hitam | Nasheed penutup + tasbih ringan |
+
+Total durasi: 55 detik
