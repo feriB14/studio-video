@@ -1,0 +1,44 @@
+name: Render Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_dir:
+        description: 'Folder video (contoh: videos/01-proses-terbentuknya-kakbah)'
+        required: true
+        default: 'videos/01-proses-terbentuknya-kakbah'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg & font
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-color-emoji
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install pillow numpy
+
+      - name: Jalankan render
+        run: |
+          cd "${{ inputs.video_dir }}"
+          python src/build_video.py
+
+      - name: Upload hasil MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-render
+          path: ${{ inputs.video_dir }}/**/*.mp4
+          if-no-files-found: error
+          retention-days: 7
