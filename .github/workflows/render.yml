@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       video_dir:
-        description: 'Folder video (contoh: videos/01-proses-terbentuknya-kakbah)'
+        description: 'Folder video (contoh: videos/02-judul-baru)'
         required: true
         default: 'videos/01-proses-terbentuknya-kakbah'
 
