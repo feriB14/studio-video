@@ -1,5 +1,6 @@
 {
-  "plugins": ["opencode-runtime-fallback"],
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": ["opencode-runtime-fallback"],
   "agent": {
     "build": {
       "fallback_models": [

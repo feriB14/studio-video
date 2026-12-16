@@ -90,7 +90,7 @@ Laporkan file yang dibuat dan engine TTS yang terpakai per scene."""
     # Coba beberapa kali dengan flag berbeda untuk mengatasi kuota habis
     max_retries = 3
     for attempt in range(max_retries):
-        cmd = [ai, "run", "--agent", "build", "--auto", prompt]
+        cmd = [ai, "run", "--agent", "build", "--dangerously-skip-permissions", prompt]
         r = run(cmd, cwd=project_dir, check=False)
         if r.returncode == 0:
             break
